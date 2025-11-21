@@ -1,0 +1,39 @@
+import java.util.regex.*;
+import java.util.*;
+import java.io.*;
+import java.util.Scanner;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+class multiply
+	{
+      
+      //private factor objF = new factor(); //INSTANCE OF CLASS FACTOR 
+      
+      public void multiply(/*LinkedList<Token> tokens*/)
+      {
+		//begin
+         final String txt = "*";
+         System.out.println(txt.matches( "*" ));
+			//objF.factor(); //Call to method FACTOR
+			emitln("MULS(SP)+ ,D0");
+		//end; 		
+	   }
+      
+      void divide(/*LinkedList<Token> tokens*/)
+      {
+		//begin
+      final String txt = "/";
+      System.out.println(txt.matches( "/" ));
+		//objF.factor(); //Call to method FACTOR
+		emitln ("’MOVE(SP)+ ,D1 ’ ");
+		emitln ("'DIVSD1,D0'");
+	//end
+	}
+
+   void emitln (String s)
+   {
+      emitln (s);     
+   }
+   
+}//end mulop class
