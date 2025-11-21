@@ -13,7 +13,7 @@ class add
    {
 	//begin
    final String txt = "+";
-   System.out.println(txt.matches( "+" ));
+   System.out.println(txt.matches( "\\+" ));
 	//objT.term(); //Call to method term
 	emitln("ADD(SP)+ ,D0 ");
 	//end
@@ -31,7 +31,7 @@ class add
    }
     void emitln (String s)
    {
-      emitln (s);     
+      System.out.println(s);     
    }
 
 }//end addclass 

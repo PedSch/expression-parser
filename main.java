@@ -9,42 +9,42 @@ class main
 {
     public static void main(String[] args) 
     {
+      System.out.println("Expression Parser Starting...");
       LinkedList<Token> tokens = new LinkedList<Token>();
  
-      String s = "";
-     
       parser symbol = new parser();    //create symbol object
       symbol.symbolTable();            // call symbol table method
-      //parser list = new parser();
-      //symbol.makeLinkedList(); 
       
+      System.out.println("Testing Factor...");
       //factor
-      factor fac = new factor();       //create token object
+      factor fac = new factor();       //create factor object
       fac.factor();                    // call factor
-      fac.GetNum();                    //call GetNum
-      fac.emitln('s');                    //call emitln
+      
+      System.out.println("Testing Multiply Operation...");
       //mulop
       mulop mul = new mulop();         //call mulop object
       mul.multiply();                  //call multiply
+      
+      System.out.println("Testing Divide Operation...");
       mul.divide();
-      mul.emitln(s);
-      //term
-      term ter = new term();           //call term object
-      ter.term();
-      ter.emitln(s);
-      ter.Expected();
+      
+      System.out.println("Testing Addition...");
       //addop
       addop ad = new addop();          //call addop object
       ad.add();
+      
+      System.out.println("Testing Subtraction...");
       ad.subtract();
-      ad.emitln(s);
-      //expression
+      
+      System.out.println("Testing Term...");
+      term ter = new term();
+      ter.term();
+      
+      System.out.println("Testing Expression...");
       expression expr = new expression();
       expr.expression();
-      expr.emitln(s);
-      expr.Expected();
-      System.out.print("\n return list " + tokens);
+      
+      System.out.println("Expression Parser Test Complete!");
+      System.out.println("Token list: " + tokens);
     }
-
-
 }

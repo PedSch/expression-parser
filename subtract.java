@@ -22,7 +22,7 @@ class subtract
    
    void emitln (String s)
    {
-      emitln (s);     
+      System.out.println(s);     
    }
 
 } //end subtract

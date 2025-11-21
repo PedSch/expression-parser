@@ -9,19 +9,19 @@ class factor
    {
      
       //begin
-      char f1;
-      f1 = 0 ; 
-      System.out.printf(" MOVE #%d,D0",f1 , GetNum());
-		emitln(f1); //  where EmitLn is *
+      int f1;
+      f1 = GetNum(); 
+      System.out.printf(" MOVE #%d,D0", f1);
+		emitln("factor processed"); //  where EmitLn is *
 		//end 
 	}
    public static int GetNum()
 	{
 		return num;
 	}
-   void emitln (char s)
+   void emitln (String s)
    {
-      emitln (s);     
+      System.out.println(s);     
    }
    
 } //end factor class  

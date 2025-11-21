@@ -15,13 +15,13 @@ class  divide
       System.out.println(txt.matches( "/" ));
 		//objF.factor(); //Call to method FACTOR
       
-		emitln ("’MOVE(SP)+ ,D1 ’ ");
-		emitln ("'DIVSD1,D0'");
+		emitln ("MOVE(SP)+,D1");
+		emitln ("DIVS D1,D0");
 	//end
 	}
    void emitln (String s)
    {
-      emitln (s); 
+      System.out.println(s); 
           
    } //end emitln
    
